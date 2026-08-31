@@ -1,0 +1,1503 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- Primary Meta Tags -->
+    <title>Md. Mehedi Hasan | WafaZone - Web Developer & Software Engineer</title>
+    <meta name="description" content="Md. Mehedi Hasan (Mehedii364) - Web Developer, Programmer, and Software Engineer building practical digital products through WafaZone. Specializing in web development, PWAs, PHP/MySQL, and Android applications.">
+    <meta name="keywords" content="Md. Mehedi Hasan, Mehedii364, WafaZone, Web Developer, Software Engineer, PWA, PHP, JavaScript, Bangladesh Developer, Portfolio">
+    <meta name="author" content="Md. Mehedi Hasan">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.wafazone.site.je/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.wafazone.site.je/">
+    <meta property="og:title" content="Md. Mehedi Hasan | WafaZone - Web Developer & Software Engineer">
+    <meta property="og:description" content="Building useful digital products. Web Developer, Programmer, and Software Engineer specializing in practical web applications and software solutions.">
+    <meta property="og:image" content="https://www.wafazone.site.je/assets/images/og-image.png">
+    <meta property="og:site_name" content="WafaZone">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.wafazone.site.je/">
+    <meta property="twitter:title" content="Md. Mehedi Hasan | WafaZone">
+    <meta property="twitter:description" content="Web Developer & Software Engineer building practical digital products.">
+    <meta property="twitter:image" content="https://www.wafazone.site.je/assets/images/twitter-card.png">
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#e0e5ec">
+    <meta name="msapplication-TileColor" content="#e0e5ec">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+    
+    <!-- Manifest -->
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Md. Mehedi Hasan",
+        "alternateName": "Mehedii364",
+        "url": "https://www.wafazone.site.je/",
+        "sameAs": [
+            "https://github.com/Mehedii364"
+        ],
+        "jobTitle": "Web Developer, Programmer, Software Engineer",
+        "worksFor": {
+            "@type": "Organization",
+            "name": "WafaZone"
+        },
+        "description": "Web Developer and Software Engineer building practical digital products focused on real-world usability."
+    }
+    </script>
+    
+    <style>
+        /* CSS Variables for Theming */
+        :root {
+            --bg-primary: #e0e5ec;
+            --bg-secondary: #f0f3f8;
+            --text-primary: #2d3748;
+            --text-secondary: #4a5568;
+            --accent: #667eea;
+            --accent-hover: #5a67d8;
+            --shadow-light: rgba(255, 255, 255, 0.7);
+            --shadow-dark: rgba(163, 177, 198, 0.6);
+            --card-bg: #e0e5ec;
+            --border-radius: 16px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        [data-theme="dark"] {
+            --bg-primary: #1a202c;
+            --bg-secondary: #2d3748;
+            --text-primary: #f7fafc;
+            --text-secondary: #cbd5e0;
+            --accent: #90cdf4;
+            --accent-hover: #63b3ed;
+            --shadow-light: rgba(255, 255, 255, 0.05);
+            --shadow-dark: rgba(0, 0, 0, 0.5);
+            --card-bg: #2d3748;
+        }
+        
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+            transition: var(--transition);
+        }
+        
+        /* Neumorphic Utilities */
+        .neu-flat {
+            background: var(--card-bg);
+            box-shadow: 
+                8px 8px 16px var(--shadow-dark),
+                -8px -8px 16px var(--shadow-light);
+            border-radius: var(--border-radius);
+        }
+        
+        .neu-pressed {
+            background: var(--card-bg);
+            box-shadow: 
+                inset 4px 4px 8px var(--shadow-dark),
+                inset -4px -4px 8px var(--shadow-light);
+            border-radius: var(--border-radius);
+        }
+        
+        .neu-button {
+            background: var(--card-bg);
+            box-shadow: 
+                6px 6px 12px var(--shadow-dark),
+                -6px -6px 12px var(--shadow-light);
+            border: none;
+            border-radius: 12px;
+            padding: 12px 24px;
+            cursor: pointer;
+            transition: var(--transition);
+            color: var(--text-primary);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .neu-button:hover {
+            box-shadow: 
+                4px 4px 8px var(--shadow-dark),
+                -4px -4px 8px var(--shadow-light);
+            transform: translateY(-2px);
+        }
+        
+        .neu-button:active {
+            box-shadow: 
+                inset 3px 3px 6px var(--shadow-dark),
+                inset -3px -3px 6px var(--shadow-light);
+            transform: translateY(0);
+        }
+        
+        .neu-button.accent {
+            background: var(--accent);
+            color: white;
+        }
+        
+        .neu-button.accent:hover {
+            background: var(--accent-hover);
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: var(--bg-primary);
+            backdrop-filter: blur(10px);
+            transition: var(--transition);
+            padding: 1rem 0;
+        }
+        
+        nav.scrolled {
+            box-shadow: 0 4px 20px var(--shadow-dark);
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--accent);
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: var(--transition);
+        }
+        
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+        
+        .nav-controls {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+        
+        .theme-toggle {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 1.2rem;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 10px;
+        }
+        
+        .mobile-menu-btn span {
+            width: 25px;
+            height: 3px;
+            background: var(--text-primary);
+            border-radius: 3px;
+            transition: var(--transition);
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 100px 0 60px;
+        }
+        
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .hero-text h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .hero-text .highlight {
+            color: var(--accent);
+        }
+        
+        .hero-text h2 {
+            font-size: 1.5rem;
+            color: var(--text-secondary);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        
+        .hero-text .role {
+            font-size: 1.1rem;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+        
+        .hero-text p {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .avatar-container {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 6rem;
+            font-weight: 700;
+            color: var(--accent);
+            background: var(--card-bg);
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-secondary);
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+        
+        /* About Section */
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .about-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+        
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .skill-tag {
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .skill-card {
+            padding: 2rem;
+            transition: var(--transition);
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .skill-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+        
+        .skill-items {
+            list-style: none;
+        }
+        
+        .skill-items li {
+            padding: 8px 0;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .skill-items li::before {
+            content: '▹';
+            color: var(--accent);
+            font-weight: bold;
+        }
+        
+        /* Projects Section */
+        .projects-filter {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+        
+        .filter-btn {
+            padding: 8px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+        
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--accent);
+            color: white;
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+        
+        .project-card {
+            padding: 2rem;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 
+                12px 12px 24px var(--shadow-dark),
+                -12px -12px 24px var(--shadow-light);
+        }
+        
+        .project-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .project-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+        
+        .project-card p {
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .tag {
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            background: var(--bg-secondary);
+            color: var(--text-secondary);
+        }
+        
+        .project-links {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .project-link {
+            padding: 8px 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        
+        .project-link.primary {
+            background: var(--accent);
+            color: white;
+        }
+        
+        .project-link.secondary {
+            background: transparent;
+            color: var(--accent);
+            border: 2px solid var(--accent);
+        }
+        
+        .project-link:hover {
+            opacity: 0.8;
+        }
+        
+        /* Wafa Ecosystem */
+        .ecosystem {
+            background: var(--bg-secondary);
+        }
+        
+        .ecosystem-intro {
+            max-width: 700px;
+            margin: 0 auto 3rem;
+            text-align: center;
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+        
+        .ecosystem-categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .category-card {
+            padding: 2rem;
+        }
+        
+        .category-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .category-projects {
+            list-style: none;
+        }
+        
+        .category-projects li {
+            padding: 10px 0;
+            border-bottom: 1px solid var(--shadow-dark);
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .category-projects li:last-child {
+            border-bottom: none;
+        }
+        
+        .category-projects li::before {
+            content: '→';
+            color: var(--accent);
+        }
+        
+        /* Workflow Section */
+        .workflow-steps {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 3rem;
+            position: relative;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        
+        .workflow-step {
+            flex: 1;
+            min-width: 120px;
+            text-align: center;
+            padding: 1.5rem;
+            position: relative;
+        }
+        
+        .step-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .workflow-step h4 {
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+            color: var(--accent);
+        }
+        
+        .workflow-step p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        
+        /* GitHub Section */
+        .github-section {
+            text-align: center;
+        }
+        
+        .github-card {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 3rem;
+        }
+        
+        .github-username {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+        
+        .github-description {
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+        
+        /* Contact Section */
+        .contact-content {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .contact-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            color: var(--text-secondary);
+            transition: var(--transition);
+        }
+        
+        .contact-item:hover {
+            color: var(--accent);
+        }
+        
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--bg-secondary);
+            padding: 3rem 0 2rem;
+            text-align: center;
+        }
+        
+        .footer-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+        
+        .copyright {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            z-index: 999;
+            font-size: 1.2rem;
+        }
+        
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+        
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Mobile Menu */
+        .mobile-menu {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: var(--bg-primary);
+            z-index: 999;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+        }
+        
+        .mobile-menu.active {
+            display: flex;
+        }
+        
+        .mobile-menu a {
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .close-menu {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 2rem;
+            cursor: pointer;
+            color: var(--text-primary);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: flex;
+            }
+            
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+            
+            .hero-buttons {
+                justify-content: center;
+            }
+            
+            .hero-visual {
+                order: -1;
+            }
+            
+            .avatar-container {
+                width: 200px;
+                height: 200px;
+                font-size: 4rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .workflow-steps {
+                flex-direction: column;
+            }
+            
+            .workflow-step {
+                width: 100%;
+            }
+        }
+        
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            
+            html {
+                scroll-behavior: auto;
+            }
+        }
+        
+        /* Loading State */
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid var(--shadow-dark);
+            border-radius: 50%;
+            border-top-color: var(--accent);
+            animation: spin 1s ease-in-out infinite;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">WafaZone</a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#ecosystem">Wafa Ecosystem</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="neu-button theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+                <div class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="close-menu" id="closeMenu">&times;</div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#ecosystem">Wafa Ecosystem</a>
+        <a href="#contact">Contact</a>
+    </div>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text reveal">
+                    <h1>Building <span class="highlight">useful</span> digital products.</h1>
+                    <h2>Md. Mehedi Hasan</h2>
+                    <p class="role">Web Developer · Programmer · Software Engineer</p>
+                    <p>I design and build practical web applications, PWAs, dashboards, developer tools and software projects focused on real-world usability.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="neu-button accent">View My Projects</a>
+                        <a href="https://github.com/Mehedii364" target="_blank" rel="noopener noreferrer" class="neu-button">GitHub</a>
+                        <a href="https://www.wafazone.site.je/" target="_blank" rel="noopener noreferrer" class="neu-button">Website</a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal">
+                    <div class="avatar-container neu-flat">
+                        MH
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="about-content reveal">
+                <p>I'm a passionate developer who enjoys converting ideas into working applications. My focus is on building practical software products that solve real problems and provide genuine value to users.</p>
+                <p>With experience across the full development stack, I specialize in creating responsive web applications, progressive web apps (PWAs), and mobile-first solutions. I believe in clean code, thoughtful architecture, and user-centered design.</p>
+                <div class="skills-list">
+                    <span class="skill-tag neu-pressed">Web Development</span>
+                    <span class="skill-tag neu-pressed">PHP/MySQL</span>
+                    <span class="skill-tag neu-pressed">JavaScript</span>
+                    <span class="skill-tag neu-pressed">PWA Development</span>
+                    <span class="skill-tag neu-pressed">API Integration</span>
+                    <span class="skill-tag neu-pressed">Database Systems</span>
+                    <span class="skill-tag neu-pressed">Android Development</span>
+                    <span class="skill-tag neu-pressed">UI/UX Implementation</span>
+                    <span class="skill-tag neu-pressed">Deployment & Hosting</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title reveal">Technical Skills</h2>
+            <p class="section-subtitle reveal">Technologies and tools I work with</p>
+            <div class="skills-grid">
+                <div class="skill-card neu-flat reveal">
+                    <h3>Frontend</h3>
+                    <ul class="skill-items">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Responsive Design</li>
+                        <li>PWA</li>
+                        <li>UI/UX</li>
+                    </ul>
+                </div>
+                <div class="skill-card neu-flat reveal">
+                    <h3>Backend</h3>
+                    <ul class="skill-items">
+                        <li>PHP</li>
+                        <li>MySQL</li>
+                        <li>REST API</li>
+                        <li>Authentication</li>
+                        <li>Database Design</li>
+                    </ul>
+                </div>
+                <div class="skill-card neu-flat reveal">
+                    <h3>Development</h3>
+                    <ul class="skill-items">
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>Android</li>
+                        <li>Termux</li>
+                        <li>API Integration</li>
+                    </ul>
+                </div>
+                <div class="skill-card neu-flat reveal">
+                    <h3>Deployment</h3>
+                    <ul class="skill-items">
+                        <li>GitHub Pages</li>
+                        <li>cPanel</li>
+                        <li>InfinityFree</li>
+                        <li>Web Hosting</li>
+                        <li>SSL</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title reveal">Featured Projects</h2>
+            <p class="section-subtitle reveal">A selection of my recent work</p>
+            <div class="projects-filter reveal">
+                <button class="filter-btn neu-button active" data-filter="all">All</button>
+                <button class="filter-btn neu-button" data-filter="productivity">Productivity</button>
+                <button class="filter-btn neu-button" data-filter="communication">Communication</button>
+                <button class="filter-btn neu-button" data-filter="health">Health</button>
+                <button class="filter-btn neu-button" data-filter="safety">Safety</button>
+                <button class="filter-btn neu-button" data-filter="utility">Utilities</button>
+            </div>
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Projects will be rendered by JavaScript -->
+            </div>
+        </div>
+    </section>
+    
+    <!-- Wafa Ecosystem Section -->
+    <section id="ecosystem" class="ecosystem">
+        <div class="container">
+            <h2 class="section-title reveal">The Wafa Ecosystem</h2>
+            <p class="ecosystem-intro reveal">WafaZone is a collection of practical software projects designed around everyday problems. Each application focuses on solving specific challenges faced by users in their daily lives.</p>
+            <div class="ecosystem-categories">
+                <div class="category-card neu-flat reveal">
+                    <h3>📊 Productivity</h3>
+                    <ul class="category-projects">
+                        <li>Hisab Tracker</li>
+                        <li>Wafa PDF Studio</li>
+                    </ul>
+                </div>
+                <div class="category-card neu-flat reveal">
+                    <h3>💬 Communication & Media</h3>
+                    <ul class="category-projects">
+                        <li>Wafa Photo Gallery</li>
+                        <li>Wafa Voice Notes</li>
+                    </ul>
+                </div>
+                <div class="category-card neu-flat reveal">
+                    <h3>🏥 Health</h3>
+                    <ul class="category-projects">
+                        <li>Wafa Tika Care</li>
+                        <li>Blood Donor Bangladesh</li>
+                    </ul>
+                </div>
+                <div class="category-card neu-flat reveal">
+                    <h3>🛡️ Safety</h3>
+                    <ul class="category-projects">
+                        <li>SAFEPEOPLE</li>
+                        <li>Smart Security Duty Manager</li>
+                    </ul>
+                </div>
+                <div class="category-card neu-flat reveal">
+                    <h3>🔧 Utilities</h3>
+                    <ul class="category-projects">
+                        <li>ONEBD</li>
+                        <li>Wafa Speed Tracker</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Development Workflow -->
+    <section id="workflow">
+        <div class="container">
+            <h2 class="section-title reveal">Development Workflow</h2>
+            <p class="section-subtitle reveal">My approach to building software</p>
+            <div class="workflow-steps">
+                <div class="workflow-step reveal">
+                    <div class="step-icon neu-flat">💡</div>
+                    <h4>Idea</h4>
+                    <p>Identify problems and conceptualize solutions</p>
+                </div>
+                <div class="workflow-step reveal">
+                    <div class="step-icon neu-flat">📋</div>
+                    <h4>Planning</h4>
+                    <p>Define requirements and architecture</p>
+                </div>
+                <div class="workflow-step reveal">
+                    <div class="step-icon neu-flat">🎨</div>
+                    <h4>UI Design</h4>
+                    <p>Create intuitive user interfaces</p>
+                </div>
+                <div class="workflow-step reveal">
+                    <div class="step-icon neu-flat">⚙️</div>
+                    <h4>Development</h4>
+                    <p>Build with clean, maintainable code</p>
+                </div>
+                <div class="workflow-step reveal">
+                    <div class="step-icon neu-flat">🧪</div>
+                    <h4>Testing</h4>
+                    <p>Ensure quality and reliability</p>
+                </div>
+                <div class="workflow-step reveal">
+                    <div class="step-icon neu-flat">🚀</div>
+                    <h4>Deployment</h4>
+                    <p>Launch and make accessible</p>
+                </div>
+                <div class="workflow-step reveal">
+                    <div class="step-icon neu-flat">🔄</div>
+                    <h4>Maintenance</h4>
+                    <p>Continuous improvement and support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- GitHub Section -->
+    <section id="github" class="github-section">
+        <div class="container">
+            <h2 class="section-title reveal">Explore My Code</h2>
+            <div class="github-card neu-flat reveal">
+                <div class="github-username">Mehedi364</div>
+                <p class="github-description">Explore my repositories, experiments and open-source development work.</p>
+                <a href="https://github.com/Mehedii364" target="_blank" rel="noopener noreferrer" class="neu-button accent">Visit GitHub</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Let's build something useful.</h2>
+            <div class="contact-content reveal">
+                <p style="color: var(--text-secondary); margin-bottom: 2rem;">Interested in collaborating or have questions about my work? Reach out through the channels below.</p>
+                <div class="contact-links">
+                    <a href="https://www.wafazone.site.je/" target="_blank" rel="noopener noreferrer" class="contact-item">
+                        <div class="contact-icon neu-flat">🌐</div>
+                        <span>Website</span>
+                    </a>
+                    <a href="https://github.com/Mehedii364" target="_blank" rel="noopener noreferrer" class="contact-item">
+                        <div class="contact-icon neu-flat">💻</div>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://github.com/Mehedii364" target="_blank" rel="noopener noreferrer" class="contact-item">
+                        <div class="contact-icon neu-flat">✉️</div>
+                        <span>Contact via GitHub</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="https://github.com/Mehedii364" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.wafazone.site.je/" target="_blank" rel="noopener noreferrer">Website</a>
+                </div>
+                <p class="copyright">© 2026 Md. Mehedi Hasan · WafaZone</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top neu-button" id="backToTop" aria-label="Back to top">↑</button>
+    
+    <script>
+        // Project Data
+        const projects = [
+            {
+                name: "ONEBD 🇧🇩",
+                description: "Bangladesh-focused super app concept containing useful services such as weather, location information, blood donor features, news and Islamic tools.",
+                category: "utility",
+                technologies: ["PWA", "JavaScript", "API"],
+                demo: "",
+                github: ""
+            },
+            {
+                name: "Hisab Tracker",
+                description: "Personal finance and calculation platform focused on Bangladesh users with AI-powered expense tracking.",
+                category: "productivity",
+                technologies: ["Kotlin", "Jetpack Compose", "AI"],
+                demo: "",
+                github: "https://github.com/Mehedii364/hisab-tracker"
+            },
+            {
+                name: "Wafa Photo Gallery",
+                description: "Mobile-first photo storage and gallery platform with albums, uploads, sharing, analytics and administration.",
+                category: "communication",
+                technologies: ["PWA", "JavaScript", "Storage"],
+                demo: "",
+                github: ""
+            },
+            {
+                name: "Blood Donor Bangladesh",
+                description: "Blood donor discovery and management platform connecting donors with those in need across Bangladesh.",
+                category: "health",
+                technologies: ["JavaScript", "PWA", "Database"],
+                demo: "",
+                github: "https://github.com/Mehedii364/Smart-Blood-Bank"
+            },
+            {
+                name: "SAFEPEOPLE",
+                description: "Smart disaster-response concept with SOS, location sharing, live mapping and relief tracking.",
+                category: "safety",
+                technologies: ["PWA", "Maps", "Real-time"],
+                demo: "",
+                github: ""
+            },
+            {
+                name: "Wafa Speed Tracker",
+                description: "Speed tracking application with map integration and a dark/neon interface.",
+                category: "utility",
+                technologies: ["PWA", "GPS", "Maps"],
+                demo: "",
+                github: ""
+            },
+            {
+                name: "Wafa Tika Care",
+                description: "Vaccine tracking and reminder application to help manage vaccination schedules.",
+                category: "health",
+                technologies: ["PWA", "Notifications", "Database"],
+                demo: "",
+                github: ""
+            },
+            {
+                name: "Wafa PDF Studio",
+                description: "PDF management and productivity application for document handling and conversion.",
+                category: "productivity",
+                technologies: ["JavaScript", "PDF", "PWA"],
+                demo: "",
+                github: ""
+            },
+            {
+                name: "Smart Security Duty Manager",
+                description: "Security duty and management platform for organizing and tracking security personnel.",
+                category: "safety",
+                technologies: ["PHP", "MySQL", "Dashboard"],
+                demo: "",
+                github: ""
+            },
+            {
+                name: "Mess Management System",
+                description: "Meal, bazar, accounting, member and administration management system for shared living.",
+                category: "productivity",
+                technologies: ["PHP", "MySQL", "Web App"],
+                demo: "",
+                github: ""
+            },
+            {
+                name: "Noor Prayer",
+                description: "Comprehensive Islamic companion Android app with prayer times, Quran, Qibla compass, and digital Tasbih.",
+                category: "utility",
+                technologies: ["Kotlin", "Jetpack Compose", "Android"],
+                demo: "",
+                github: "https://github.com/Mehedii364/salah"
+            },
+            {
+                name: "PipraPay",
+                description: "Open source self-hosted payment automation platform supporting multiple gateways including bKash, Nagad, UPI, and more.",
+                category: "utility",
+                technologies: ["PHP", "REST API", "Plugins"],
+                demo: "",
+                github: "https://github.com/Mehedii364/PipraPay"
+            },
+            {
+                name: "Wafa Nearby",
+                description: "Location-based service discovering what's happening around you - the Internet for the Physical World.",
+                category: "utility",
+                technologies: ["PWA", "Location", "API"],
+                demo: "",
+                github: "https://github.com/Mehedii364/Wafa-Nearby"
+            },
+            {
+                name: "Wafa Lost & Found",
+                description: "Platform for reporting and finding lost items in your community.",
+                category: "utility",
+                technologies: ["HTML", "Kotlin", "Android"],
+                demo: "",
+                github: "https://github.com/Mehedii364/wafa-lost-founds"
+            }
+        ];
+        
+        // Render Projects
+        function renderProjects(filter = 'all') {
+            const grid = document.getElementById('projectsGrid');
+            grid.innerHTML = '';
+            
+            const filtered = filter === 'all' 
+                ? projects 
+                : projects.filter(p => p.category === filter);
+            
+            filtered.forEach((project, index) => {
+                const card = document.createElement('div');
+                card.className = 'project-card neu-flat reveal';
+                card.style.animationDelay = `${index * 0.1}s`;
+                
+                const iconMap = {
+                    'ONEBD 🇧🇩': '🇧🇩',
+                    'Hisab Tracker': '💰',
+                    'Wafa Photo Gallery': '📸',
+                    'Blood Donor Bangladesh': '🩸',
+                    'SAFEPEOPLE': '🛡️',
+                    'Wafa Speed Tracker': '⚡',
+                    'Wafa Tika Care': '💉',
+                    'Wafa PDF Studio': '📄',
+                    'Smart Security Duty Manager': '👮',
+                    'Mess Management System': '🍽️',
+                    'Noor Prayer': '🕌',
+                    'PipraPay': '🐜',
+                    'Wafa Nearby': '📍',
+                    'Wafa Lost & Found': '🔍'
+                };
+                
+                const icon = iconMap[project.name] || '🚀';
+                
+                let linksHtml = '';
+                if (project.github) {
+                    linksHtml += `<a href="${project.github}" target="_blank" rel="noopener noreferrer" class="project-link secondary">GitHub</a>`;
+                }
+                if (project.demo) {
+                    linksHtml += `<a href="${project.demo}" target="_blank" rel="noopener noreferrer" class="project-link primary">View Project</a>`;
+                } else {
+                    linksHtml += `<span class="project-link" style="opacity: 0.6; cursor: default;">Coming Soon</span>`;
+                }
+                
+                card.innerHTML = `
+                    <div class="project-icon">${icon}</div>
+                    <h3>${project.name}</h3>
+                    <p>${project.description}</p>
+                    <div class="project-tags">
+                        ${project.technologies.map(tech => `<span class="tag">${tech}</span>`).join('')}
+                    </div>
+                    <div class="project-links">
+                        ${linksHtml}
+                    </div>
+                `;
+                
+                grid.appendChild(card);
+            });
+            
+            // Re-trigger reveal animations
+            setTimeout(() => {
+                observeElements();
+            }, 100);
+        }
+        
+        // Filter Buttons
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                renderProjects(btn.dataset.filter);
+            });
+        });
+        
+        // Theme Toggle
+        const themeToggle = document.getElementById('themeToggle');
+        const html = document.documentElement;
+        
+        // Load saved theme
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        html.setAttribute('data-theme', savedTheme);
+        themeToggle.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
+        
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = html.getAttribute('data-theme');
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            
+            html.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            themeToggle.textContent = newTheme === 'dark' ? '☀️' : '🌙';
+        });
+        
+        // Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const closeMenu = document.getElementById('closeMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.add('active');
+        });
+        
+        closeMenu.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+        });
+        
+        // Close mobile menu when clicking links
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+            });
+        });
+        
+        // Sticky Navigation
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        
+        // Active Navigation State
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-links a');
+        
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.scrollY >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        // Scroll Reveal Animation
+        function observeElements() {
+            const reveals = document.querySelectorAll('.reveal');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+            
+            reveals.forEach(el => observer.observe(el));
+        }
+        
+        // Back to Top Button
+        const backToTop = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+        
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Smooth Scrolling for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProjects();
+            observeElements();
+        });
+        
+        // Service Worker Registration (PWA)
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(registration => {
+                        console.log('SW registered:', registration);
+                    })
+                    .catch(error => {
+                        console.log('SW registration failed:', error);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>
