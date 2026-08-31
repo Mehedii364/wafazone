@@ -1,0 +1,17 @@
+{
+  "name": "WafaZone - Md. Mehedi Hasan",
+  "short_name": "WafaZone",
+  "description": "Portfolio of Md. Mehedi Hasan - Web Developer, Programmer, and Software Engineer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e0e5ec",
+  "theme_color": "#e0e5ec",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
