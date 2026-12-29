@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="MEHEDI RIDER — Interactive 3D Driving Environment (Phase 1 Foundation)" />
+  <title>MEHEDI RIDER — 3D Driving Foundation</title>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./src/vendor/mini-three.js"
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <canvas id="game-canvas" aria-label="MEHEDI RIDER 3D driving canvas"></canvas>
+
+  <div id="hud">
+    <div class="hud-top">
+      <div class="brand-card">
+        <div>
+          <h1 class="brand-title">MEHEDI RIDER</h1>
+          <div class="brand-sub">PHASE 1 · 3D FOUNDATION</div>
+        </div>
+        <div class="lap-block">
+          <span id="hud-lap">LAP 1</span>
+          <span id="hud-time">00:00.0</span>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <button id="btn-camera" class="hud-btn" type="button" title="Cycle camera view (C)">CAM: CHASE</button>
+        <button id="btn-time" class="hud-btn" type="button" title="Cycle time of day (T)">DAY</button>
+        <button id="btn-lights" class="hud-btn" type="button" title="Toggle headlights (L)">LIGHTS</button>
+        <button id="btn-mute" class="hud-btn" type="button" title="Toggle sound (M)">AUDIO ON</button>
+        <button id="btn-reset" class="hud-btn" type="button" title="Reset car to start (R)">RESET</button>
+      </div>
+    </div>
+
+    <div id="hud-drift" aria-live="polite">DRIFT</div>
+
+    <div class="hud-bottom">
+      <div class="minimap-wrap">
+        <canvas id="hud-minimap" width="152" height="132" aria-label="Circuit minimap"></canvas>
+        <div class="minimap-meta">
+          <span>CIRCUIT</span>
+          <span id="hud-surface">ASPHALT</span>
+        </div>
+      </div>
+
+      <div class="controls-hint">
+        <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / Arrows Drive</span>
+        <span><kbd>Space</kbd> Drift</span>
+        <span><kbd>Shift</kbd> Nitro</span>
+        <span><kbd>C</kbd> Camera</span>
+        <span><kbd>T</kbd> Sky</span>
+        <span><kbd>L</kbd> Lights</span>
+        <span><kbd>H</kbd> Horn</span>
+        <span><kbd>R</kbd> Reset</span>
+      </div>
+
+      <div class="speed-cluster">
+        <div class="speed-row">
+          <div>
+            <div id="hud-speed">000</div>
+            <div class="speed-unit">KM/H</div>
+          </div>
+          <div id="hud-gear" aria-label="Current gear">1</div>
+        </div>
+        <div class="meter">
+          <div class="meter-label"><span>RPM</span><span>GT</span></div>
+          <div class="meter-track"><div id="hud-rpm-fill"></div></div>
+        </div>
+        <div class="meter">
+          <div class="meter-label"><span>NITRO</span><span>SHIFT</span></div>
+          <div class="meter-track"><div id="hud-nitro-fill"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="touch-controls" aria-label="Touch driving controls">
+    <div class="touch-group">
+      <button class="touch-btn" type="button" data-touch-control="left" aria-label="Steer left">◀</button>
+      <button class="touch-btn" type="button" data-touch-control="right" aria-label="Steer right">▶</button>
+    </div>
+    <div class="touch-group">
+      <button class="touch-btn" type="button" data-touch-control="handbrake" aria-label="Handbrake">DRF</button>
+      <button class="touch-btn" type="button" data-touch-control="boost" aria-label="Nitro boost">NOS</button>
+      <button class="touch-btn brake" type="button" data-touch-control="brake" aria-label="Brake or reverse">BRK</button>
+      <button class="touch-btn gas" type="button" data-touch-control="throttle" aria-label="Accelerate">GAS</button>
+    </div>
+  </div>
+
+  <div id="error-banner" role="alert">
+    <strong>WebGL Unavailable</strong>
+    <p style="margin-top:8px;font-size:13px;color:#cbd5e1;">Please enable hardware acceleration or use a modern WebGL-capable browser.</p>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
